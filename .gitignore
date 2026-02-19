@@ -1,0 +1,15 @@
+# Python environment
+__pycache__/
+*.pyc
+env/
+venv/
+
+# Environment variables (Never push API keys!)
+.env
+
+# Temporary uploaded files
+temp_uploads/
+*.pdf
+*.jpg
+*.jpeg
+*.png
